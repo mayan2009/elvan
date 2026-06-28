@@ -1,0 +1,10 @@
+from .auth import router as auth
+from .products import router as products
+from .cart import router as cart
+from .wishlist import router as wishlist
+from .orders import router as orders
+from .reviews import router as reviews
+from .coupons import router as coupons
+from .payments import router as payments
+from .contact import router as contact
+from .admin import router as admin
